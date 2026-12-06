@@ -5,7 +5,6 @@ Computer Science student and backend developer building REST APIs and backend sy
 I'm currently learning cloud computing, Linux, PostgreSQL, C++, Python, and DevOps.
 
 
-
 ## About Me
 
 I build backend applications and REST APIs with JavaScript, Node.js, and Express.
@@ -16,11 +15,6 @@ I'm also exploring cloud computing, Linux, PostgreSQL, and DevOps while improvin
 ## Languages and Tools
 
 [![My Skills](https://skillicons.dev/icons?i=js,nodejs,express,mongodb,postgres,git,github,linux,python,cpp)](https://skillicons.dev)
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmansalifu34-pixel&layout=compact&theme=dark&hide_border=true" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=usmansalifu34-pixel&show_icons=true&theme=dark&hide_border=true" />
-
 
 
 ## GitHub Stats
@@ -62,7 +56,6 @@ API designed to track students' assignments.
 - AWS
 - Linux
 - DevOps
-
 
 
 ## Connect with me
