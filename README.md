@@ -1,14 +1,3 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=180&section=header&text=Salifu%20Usman&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Backend+Developer;Node.js+%7C+Express+%7C+MongoDB;Learning+Cloud+%26+DevOps" />
-
-</div>
-
-
-
-
 # Hi, I'm Usman Salifu
 
 Computer Science student and backend developer building REST APIs and backend systems.
@@ -43,7 +32,17 @@ I'm also exploring cloud computing, Linux, PostgreSQL, and DevOps while improvin
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/usmansalifu34-pixel/usmansalifu34-pixel/output/github-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/usmansalifu34-pixel/usmansalifu34-pixel/output/github-snake.svg" />
 </picture>
+
+## Coding Activity
+
+<img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=75790&api_domain=hackatime.hackclub.com&theme=dark&hide_border=true&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime coding stats" />
+
 ## Featured Projects
+
+### hostelHub (Elkahub)
+Subscription marketplace connecting hostel vendors with residents: Paystack recurring billing, signed webhooks, S3 image storage.
+
+[View Project](https://github.com/usmansalifu34-pixel/hostelHub)
 
 ### Sustainability Marketplace
 Online marketplace for sustainable products, similar to Jumia.
@@ -69,6 +68,3 @@ API designed to track students' assignments.
 ## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/usman-s-307150392/)
-
-
-
